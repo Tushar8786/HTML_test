@@ -1,0 +1,62 @@
+<!doctype html>
+<head? lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Social Feed (Demo)</title>
+  <style>
+    body{margin:0;font-family:system-ui,Arial;background:#f0f2f5;color:#1c1e21}
+    .nav{position:sticky;top:0;display:flex;gap:10px;align-items:center;
+         padding:10px 14px;background:#fff;border-bottom:1px solid #e4e6eb}
+    .brand{color:#1877f2;font-weight:800}
+    .wrap{max-width:720px;margin:14px auto;padding:0 10px}
+    .card{background:#fff;border:1px solid #e4e6eb;border-radius:12px;padding:12px}
+    .row{display:flex;gap:10px;align-items:center}
+    .avatar{width:40px;height:40px;border-radius:50%;background:#dfe3ee;flex:0 0 auto}
+    .composer input{flex:1;border:1px solid #e4e6eb;border-radius:999px;padding:10px 14px;outline:none}
+    .post p{margin:10px 0}
+    .img{height:220px;background:#e8ebf5;border-radius:10px}
+    .actions{display:flex;gap:8px;margin-top:8px}
+    .btn{border:1px solid #e4e6eb;background:#fff;border-radius:999px;padding:6px 10px;cursor:pointer}
+    .muted{color:#65676b;font-size:12px;margin-top:6px}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">SocialBook</div>
+    <input style="margin-left:auto;border:1px solid #e4e6eb;border-radius:999px;padding:8px 12px"
+           placeholder="Search" />
+  </header>
+
+  <main class="wrap">
+    <!-- Composer -->
+    <section class="card composer">
+      <div class="row">
+        <div class="avatar" aria-hidden="true"></div>
+        <input id="composer" placeholder="What's on your mind?" />
+        <button class="btn" onclick="postIt()">Post</button>
+      </div>
+    </section>
+
+    <!-- A single post -->
+    <article class="card post" style="margin-top:12px">
+      <div class="row">
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <strong>Jane Cooper</strong><br/>
+          <span class="muted">1 hr · Public</span>
+        </div>
+      </div>
+      <p>Sunny weekend hike with friends 🌿⛰️</p>
+      <div class="img" role="img" aria-label="Hike photo placeholder"></div>
+      <div class="muted"><span id="likeCount">23</span> likes · 3 comments</div>
+      <div class="actions">
+        <button class="btn" onclick="toggleLike(this)">👍 Like</button>
+        <button class="btn">💬 Comment</button>
+        <button class="btn">↗️ Share</button>
+      </div>
+    </article>
+  </main>
+</body>
+</head>
+</html>

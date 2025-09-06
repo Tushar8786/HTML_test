@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f7fa;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+    }
+
+    form {
+        background: #fff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        max-width: 400px;
+        width: 100%;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    form div {
+        margin-bottom: 15px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    label {
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"] {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        transition: border-color 0.3s;
+    }
+
+    input:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+
+    /* Radio buttons section */
+    div p {
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    input[type="radio"] {
+        margin-right: 6px;
+    }
+
+    label[for="basic"],
+    label[for="VIP"],
+    label[for="Sadra Premium"] {
+        font-weight: normal;
+        margin-right: 15px;
+    }
+
+    /* Optional: Add submit button styling */
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #007bff;
+        border: none;
+        border-radius: 6px;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+</style>
+
+<body>
+    <h1>Forms in HTML</h1>
+    <form action="/submit.php">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Enter Name" required>
+        </div>
+        <div>
+            <label for="phone">Telephone</label>
+            <input id="phone" type="tel" placeholder="Enter Telephone" required>
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Enter email" required>
+        </div>
+        <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter Password" required>
+        </div>
+        <div>
+            <label for="dob">Date Of Birth</label>
+            <input id="dob" type="date" placeholder="Enter Date of Birth" required>
+        </div>
+        <div>
+            <p>Enter Subscription Plan</p>
+            <label for="basic">Basic</label>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <label for="VIP ">VIP</label>
+            <input id="vip" type="radio" name="'subscription" value="vip">
+            <label for="Sadra Premium">Sadra Premium</label>
+            <input id="sadra premium" type="radio" name="subscription" value="sadra premium">
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+</body>
+
+</html>

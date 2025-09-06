@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelStu.com - Travel to Bali</title>
+</head>
+     <style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #89f7fe, #66a6ff);
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    h1 {
+        text-align: center;
+        color: #fff;
+        margin-bottom: 20px;
+    }
+
+    form {
+        background: #fff;
+        padding: 25px 30px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        max-width: 400px;
+        width: 100%;
+    }
+
+    form div {
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+        transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #66a6ff;
+        box-shadow: 0 0 5px rgba(102, 166, 255, 0.6);
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 80px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #66a6ff;
+        border: none;
+        color: #fff;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    button:hover {
+        background: #4d8be0;
+    }
+</style>
+
+   
+<body>
+    <h1>Bali Trip (Interested One's Details)</h1>
+    <form submit="">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Enter Name" required>
+        </div>
+        <div>
+            <label for="age">Age</label>
+            <input id="age" type="number" placeholder="Enter Age" required>
+        </div>
+        <div>
+            <label for="phoneno">Phone</label>
+            <input id="phoneno" type="tel" placeholder="Enter Number" required>
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Enter Email" required>
+        </div>
+        <div>
+            <label for="add">Address</label>
+            <textarea name="Address" id="add"></textarea>
+        </div>
+        <div>
+            <button type="Submit">Submit Button</button>
+        </div>
+    </form>
+</body>
+
+</html>
